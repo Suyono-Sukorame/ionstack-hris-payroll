@@ -1,0 +1,734 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dasbor Utama — IONSTACK HRIS &amp; PAYROLL</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="d301fb3e94320de5===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'emerald-brand': '#059669',
+        'canvas-gray': '#F8FAFC',
+        'card-white': '#FFFFFF',
+        'subtle-gray': '#F1F5F9',
+        'border-subtle': '#E2E8F0',
+        'success': '#047857',
+        'on-success': '#FFFFFF',
+        'success-container': '#D1FAE5',
+        'on-success-container': '#065F46',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#92400E',
+        'info': '#1D4ED8',
+        'on-info': '#FFFFFF',
+        'info-container': '#DBEAFE',
+        'on-info-container': '#1E40AF',
+        'light-primary': '#006948',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#00855D',
+        'light-on-primary-container': '#F5FFF7',
+        'light-secondary': '#3E6753',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#C0EDD3',
+        'light-on-secondary-container': '#446D58',
+        'light-tertiary': '#9B3E3B',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#BA5551',
+        'light-on-tertiary-container': '#FFFBFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF8FF',
+        'light-on-background': '#131B2E',
+        'light-surface': '#FAF8FF',
+        'light-surface-dim': '#D2D9F4',
+        'light-surface-bright': '#FAF8FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F3FF',
+        'light-surface-container': '#EAEDFF',
+        'light-surface-container-high': '#E2E7FF',
+        'light-surface-container-highest': '#DAE2FD',
+        'light-on-surface': '#131B2E',
+        'light-surface-variant': '#D8E6DC',
+        'light-on-surface-variant': '#3D4A42',
+        'light-outline': '#6D7A72',
+        'light-outline-variant': '#BCCAC0',
+        'light-inverse-surface': '#283044',
+        'light-inverse-on-surface': '#EEF0FF',
+        'light-inverse-primary': '#68DBA9',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#68DBA9',
+        'dark-on-primary': '#003825',
+        'dark-primary-container': '#25A475',
+        'dark-on-primary-container': '#002114',
+        'dark-secondary': '#A4D0B8',
+        'dark-on-secondary': '#0C3726',
+        'dark-secondary-container': '#28513E',
+        'dark-on-secondary-container': '#97C2AA',
+        'dark-tertiary': '#FFB3AE',
+        'dark-on-tertiary': '#601214',
+        'dark-tertiary-container': '#DD706B',
+        'dark-on-tertiary-container': '#420004',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0B1326',
+        'dark-on-background': '#DAE2FD',
+        'dark-surface': '#0B1326',
+        'dark-surface-dim': '#0B1326',
+        'dark-surface-bright': '#31394D',
+        'dark-surface-container-lowest': '#060E20',
+        'dark-surface-container-low': '#131B2E',
+        'dark-surface-container': '#171F33',
+        'dark-surface-container-high': '#222A3D',
+        'dark-surface-container-highest': '#2D3449',
+        'dark-on-surface': '#DAE2FD',
+        'dark-surface-variant': '#3D4A42',
+        'dark-on-surface-variant': '#BCCAC0',
+        'dark-outline': '#87948B',
+        'dark-outline-variant': '#3D4A42',
+        'dark-inverse-surface': '#DAE2FD',
+        'dark-inverse-on-surface': '#283044',
+        'dark-inverse-primary': '#006C4A',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '32px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Alata"', 'sans-serif'],
+        'headline': ['"Alata"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Alata&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>document.addEventListener('DOMContentLoaded', () => lucide.createIcons());</script>
+</head>
+<body class="bg-canvas-gray text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex bg-canvas-gray">
+
+    <!-- Mobile Sidebar Backdrop -->
+    <div id="sidebar-backdrop" class="fixed inset-0 z-40 bg-light-scrim/40 hidden lg:hidden" onclick="toggleMobileSidebar()"></div>
+
+    <!-- Left Sidebar -->
+    <aside id="app-sidebar" class="fixed inset-y-0 left-0 z-50 w-64 shrink-0 bg-card-white border-r border-border-subtle flex flex-col min-h-screen transform -translate-x-full lg:translate-x-0 lg:static transition-transform duration-surface-enter">
+      <!-- Brand Header -->
+      <div class="h-16 px-5 flex items-center justify-between border-b border-border-subtle shrink-0">
+        <a href="../main-dashboard/MainDashboard.html" class="flex items-center gap-2.5">
+          <span class="inline-flex items-center justify-center w-8 h-8 rounded bg-light-primary text-light-on-primary">
+            <i data-lucide="layers" class="w-4 h-4" aria-hidden="true"></i>
+          </span>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-md text-light-on-surface leading-none" data-design-text-token="title-md">IONSTACK</span>
+            <span class="font-label text-label-sm text-light-primary tracking-wider mt-0.5" data-design-text-token="label-sm">HRIS &amp; PAYROLL</span>
+          </div>
+        </a>
+        <button type="button" onclick="toggleMobileSidebar()" class="lg:hidden p-1.5 rounded text-light-on-surface-variant hover:bg-subtle-gray" aria-label="Tutup menu">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+
+      <!-- Navigation Links -->
+      <nav aria-label="Navigasi utama" class="flex-1 overflow-y-auto px-3 py-4 flex flex-col gap-1">
+        <a href="../main-dashboard/MainDashboard.html" aria-current="page" class="flex items-center gap-3 px-3 py-2 rounded bg-success-container text-on-success-container font-label text-label-lg">
+          <i data-lucide="layout-dashboard" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+          <span data-design-text-token="label-lg">Ringkasan</span>
+        </a>
+        <a href="#organisasi" class="flex items-center gap-3 px-3 py-2 rounded text-light-on-surface-variant hover:bg-subtle-gray hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+          <i data-lucide="building-2" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+          <span data-design-text-token="label-lg">Organisasi</span>
+        </a>
+        <a href="../employee-directory/EmployeeDirectory.html" class="flex items-center gap-3 px-3 py-2 rounded text-light-on-surface-variant hover:bg-subtle-gray hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+          <i data-lucide="users" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+          <span data-design-text-token="label-lg">Manajemen Karyawan</span>
+        </a>
+        <a href="../attendance-dashboard/AttendanceDashboard.html" class="flex items-center gap-3 px-3 py-2 rounded text-light-on-surface-variant hover:bg-subtle-gray hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+          <i data-lucide="clock" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+          <span data-design-text-token="label-lg">Absensi</span>
+        </a>
+        <a href="#jadwal-shift" class="flex items-center gap-3 px-3 py-2 rounded text-light-on-surface-variant hover:bg-subtle-gray hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+          <i data-lucide="calendar-clock" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+          <span data-design-text-token="label-lg">Jadwal Shift</span>
+        </a>
+        <a href="#cuti-izin" class="flex items-center gap-3 px-3 py-2 rounded text-light-on-surface-variant hover:bg-subtle-gray hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+          <i data-lucide="calendar-off" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+          <span data-design-text-token="label-lg">Cuti &amp; Izin</span>
+        </a>
+        <a href="../payroll-dashboard/PayrollDashboard.html" class="flex items-center gap-3 px-3 py-2 rounded text-light-on-surface-variant hover:bg-subtle-gray hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+          <i data-lucide="banknote" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+          <span data-design-text-token="label-lg">Payroll</span>
+        </a>
+        <a href="#tunjangan-potongan" class="flex items-center gap-3 px-3 py-2 rounded text-light-on-surface-variant hover:bg-subtle-gray hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+          <i data-lucide="wallet" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+          <span data-design-text-token="label-lg">Tunjangan &amp; Potongan</span>
+        </a>
+        <a href="#rekrutmen" class="flex items-center gap-3 px-3 py-2 rounded text-light-on-surface-variant hover:bg-subtle-gray hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+          <i data-lucide="user-plus" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+          <span data-design-text-token="label-lg">Rekrutmen</span>
+        </a>
+        <a href="#kinerja" class="flex items-center gap-3 px-3 py-2 rounded text-light-on-surface-variant hover:bg-subtle-gray hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+          <i data-lucide="target" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+          <span data-design-text-token="label-lg">Kinerja</span>
+        </a>
+        <a href="#pelatihan" class="flex items-center gap-3 px-3 py-2 rounded text-light-on-surface-variant hover:bg-subtle-gray hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+          <i data-lucide="graduation-cap" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+          <span data-design-text-token="label-lg">Pelatihan</span>
+        </a>
+        <a href="#kontrak-dokumen" class="flex items-center gap-3 px-3 py-2 rounded text-light-on-surface-variant hover:bg-subtle-gray hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+          <i data-lucide="file-text" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+          <span data-design-text-token="label-lg">Kontrak &amp; Dokumen</span>
+        </a>
+        <a href="#manajemen-aset" class="flex items-center gap-3 px-3 py-2 rounded text-light-on-surface-variant hover:bg-subtle-gray hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+          <i data-lucide="laptop" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+          <span data-design-text-token="label-lg">Manajemen Aset</span>
+        </a>
+        <a href="#portal-karyawan" class="flex items-center gap-3 px-3 py-2 rounded text-light-on-surface-variant hover:bg-subtle-gray hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+          <i data-lucide="user-check" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+          <span data-design-text-token="label-lg">Portal Karyawan</span>
+        </a>
+        <a href="#laporan" class="flex items-center gap-3 px-3 py-2 rounded text-light-on-surface-variant hover:bg-subtle-gray hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+          <i data-lucide="bar-chart-3" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+          <span data-design-text-token="label-lg">Laporan &amp; Analitik</span>
+        </a>
+        <a href="#pusat-persetujuan" class="flex items-center justify-between gap-2 px-3 py-2 rounded text-light-on-surface-variant hover:bg-subtle-gray hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+          <span class="flex items-center gap-3">
+            <i data-lucide="check-square" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+            <span data-design-text-token="label-lg">Pusat Persetujuan</span>
+          </span>
+          <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" class="inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm tabular-nums">
+            <span data-design-text-token="label-sm">19</span>
+          </span>
+        </a>
+        <a href="#pengaturan" class="flex items-center gap-3 px-3 py-2 rounded text-light-on-surface-variant hover:bg-subtle-gray hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+          <i data-lucide="settings" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+          <span data-design-text-token="label-lg">Pengaturan</span>
+        </a>
+      </nav>
+    </aside>
+
+    <!-- Main Workspace Wrapper -->
+    <div class="flex-1 flex flex-col min-w-0">
+
+      <!-- Top Navigation Bar -->
+      <header class="sticky top-0 z-30 h-16 bg-card-white border-b border-border-subtle px-4 lg:px-6 flex items-center justify-between gap-4">
+        <div class="flex items-center gap-3 min-w-0">
+          <button type="button" onclick="toggleMobileSidebar()" class="lg:hidden inline-flex items-center justify-center w-9 h-9 rounded border border-border-subtle text-light-on-surface hover:bg-subtle-gray" aria-label="Buka navigasi">
+            <i data-lucide="menu" class="w-4 h-4"></i>
+          </button>
+
+          <!-- Organization Selector -->
+          <div class="relative">
+            <button type="button" id="org-switcher-btn" onclick="toggleOrgDropdown()" class="inline-flex items-center gap-2 px-3 py-1.5 rounded bg-canvas-gray border border-border-subtle hover:border-light-primary text-light-on-surface font-label text-label-md transition-colors duration-state-change">
+              <i data-lucide="building-2" class="w-4 h-4 text-light-primary shrink-0" aria-hidden="true"></i>
+              <span id="active-org-name" class="truncate max-w-[180px]" data-design-text-token="label-md">PT Nusantara Niaga</span>
+              <i data-lucide="chevron-down" class="w-3.5 h-3.5 text-light-on-surface-variant shrink-0" aria-hidden="true"></i>
+            </button>
+            <div id="org-dropdown" class="hidden absolute left-0 mt-2 w-72 bg-card-white rounded-md border border-border-subtle shadow-lg p-1.5 z-50">
+              <div class="px-2.5 py-1.5 text-label-sm text-light-on-surface-variant border-b border-border-subtle mb-1">Pilih Entitas Organisasi</div>
+              <button type="button" onclick="selectOrg(&#39;PT Nusantara Niaga&#39;)" class="w-full text-left px-2.5 py-2 rounded-sm hover:bg-subtle-gray flex items-center justify-between text-body-sm text-light-on-surface">
+                <span>PT Nusantara Niaga (Perdagangan)</span>
+                <i data-lucide="check" class="w-3.5 h-3.5 text-light-primary"></i>
+              </button>
+              <button type="button" onclick="selectOrg(&#39;KSP Maju Bersama&#39;)" class="w-full text-left px-2.5 py-2 rounded-sm hover:bg-subtle-gray text-body-sm text-light-on-surface">
+                KSP Maju Bersama (Koperasi)
+              </button>
+              <button type="button" onclick="selectOrg(&#39;Yayasan Al-Hidayah&#39;)" class="w-full text-left px-2.5 py-2 rounded-sm hover:bg-subtle-gray text-body-sm text-light-on-surface">
+                Yayasan Al-Hidayah (Pesantren &amp; Sekolah)
+              </button>
+              <button type="button" onclick="selectOrg(&#39;RS Harapan Kasih&#39;)" class="w-full text-left px-2.5 py-2 rounded-sm hover:bg-subtle-gray text-body-sm text-light-on-surface">
+                RS Harapan Kasih (Klinik &amp; RS)
+              </button>
+              <button type="button" onclick="selectOrg(&#39;CV Karya Konstruksi&#39;)" class="w-full text-left px-2.5 py-2 rounded-sm hover:bg-subtle-gray text-body-sm text-light-on-surface">
+                CV Karya Konstruksi (Kontraktor)
+              </button>
+            </div>
+          </div>
+
+          <!-- Branch / Unit Selector -->
+          <div class="hidden md:flex items-center">
+            <select aria-label="Pilih cabang atau unit" class="px-3 py-1.5 rounded bg-canvas-gray border border-border-subtle text-label-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              <option>Semua Cabang (8 Unit)</option>
+              <option>Cabang Makassar (WITA)</option>
+              <option>Kantor Pusat Jakarta</option>
+              <option>Cabang Surabaya</option>
+              <option>Unit Gudang Balikpapan</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Global Search & Right Controls -->
+        <div class="flex items-center gap-3">
+          <div class="hidden xl:block relative w-72">
+            <span aria-hidden="true" class="absolute left-3 top-1/2 -translate-y-1/2 text-light-on-surface-variant pointer-events-none">
+              <i data-lucide="search" class="w-4 h-4"></i>
+            </span>
+            <input type="search" placeholder="Cari karyawan, NIP, atau modul..." class="w-full pl-9 pr-3 py-1.5 rounded bg-canvas-gray border border-border-subtle text-body-sm text-light-on-surface placeholder:text-light-on-surface-variant/60 focus:bg-card-white focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </div>
+
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Notifikasi (4 belum dibaca)" class="relative inline-flex items-center justify-center w-9 h-9 rounded bg-card-white text-light-on-surface-variant border border-border-subtle hover:bg-subtle-gray hover:text-light-on-surface transition-colors duration-state-change">
+            <i data-lucide="bell" class="w-4 h-4" aria-hidden="true"></i>
+            <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" class="absolute top-2 right-2 w-2 h-2 rounded-full bg-emerald-brand"></span>
+          </button>
+
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Pusat Bantuan" class="inline-flex items-center justify-center w-9 h-9 rounded bg-card-white text-light-on-surface-variant border border-border-subtle hover:bg-subtle-gray hover:text-light-on-surface transition-colors duration-state-change">
+            <i data-lucide="help-circle" class="w-4 h-4" aria-hidden="true"></i>
+          </button>
+
+          <!-- User Profile Menu -->
+          <div class="flex items-center gap-2.5 pl-3 border-l border-border-subtle">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCDcWJuIVgSGC8o3hAUUVVG1mgDtUxlZQF1Mq2qoOV9dLZGxvvU51UrR3dslvJDNh3ahQmwUUDjODKZ2lS40QX_n_CVit_IQ1Y0pOTt0f37G-OUnQKVUMqHex6V3WE6WZ39KLkn7ayD67uokoGcglHRmXzr51Vj7EOuOij2RkCTwsyE8ZIaWPglS-uB5gO3cE3BLNrQqCZI3gM1IUr-hXflFXv4CcnHF4h2hjYZdcnceJo03WGyiJMKZ2PcaJ8" alt="Nadia Kusuma" class="w-8 h-8 rounded-full object-cover border border-border-subtle" data-stitch-original-src="b10075992802b57a===../../images/avatar_hr_director.jpg">
+            <div class="hidden sm:flex flex-col text-left">
+              <span class="font-label text-label-md text-light-on-surface leading-tight" data-design-text-token="label-md">Nadia Kusuma</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant leading-tight" data-design-text-token="body-sm">Direktur HRD</span>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- Main Content -->
+      <main class="flex-1 p-4 lg:p-6 max-w-[1440px] w-full mx-auto flex flex-col gap-6">
+
+        <!-- Page Header & Global Filters -->
+        <section class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+          <div>
+            <h1 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Ringkasan Eksekutif HR &amp; Payroll</h1>
+            <p class="font-body text-body-md text-light-on-surface-variant mt-0.5" data-design-text-token="body-md">Pemantauan tenaga kerja lintas entitas per 04/12/2026 • Zona Waktu Asia/Makassar (WITA)</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2.5">
+            <div class="inline-flex items-center gap-2 px-3 py-2 rounded bg-card-white border border-border-subtle text-label-md text-light-on-surface">
+              <i data-lucide="calendar" class="w-4 h-4 text-light-on-surface-variant" aria-hidden="true"></i>
+              <span class="tabular-nums" data-design-text-token="label-md">01/12/2026 – 04/12/2026</span>
+            </div>
+            <a href="../payroll-dashboard/PayrollDashboard.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change shadow-sm">
+              <i data-lucide="banknote" class="w-4 h-4" aria-hidden="true"></i>
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Proses Payroll</span>
+            </a>
+          </div>
+        </section>
+
+        <!-- 8 KPI Cards Grid -->
+        <section aria-label="Metrik utama" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 items-stretch">
+          <!-- KPI 1 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-card-white rounded-md border border-border-subtle p-4 shadow-sm flex flex-col justify-between gap-2 h-full">
+            <header class="flex items-center justify-between gap-2">
+              <h2 class="font-title text-title-sm text-light-on-surface-variant" data-design-text-token="title-sm">Total Karyawan</h2>
+              <span class="inline-flex items-center justify-center w-8 h-8 rounded bg-subtle-gray text-light-primary">
+                <i data-lucide="users" class="w-4 h-4" aria-hidden="true"></i>
+              </span>
+            </header>
+            <div>
+              <p class="font-headline text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg">1.284</p>
+              <p class="font-body text-body-sm text-success flex items-center gap-1 mt-1" data-design-text-token="body-sm">
+                <i data-lucide="trending-up" class="w-3.5 h-3.5" aria-hidden="true"></i>
+                <span>+38 karyawan baru bulan ini</span>
+              </p>
+            </div>
+          </article>
+
+          <!-- KPI 2 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-card-white rounded-md border border-border-subtle p-4 shadow-sm flex flex-col justify-between gap-2 h-full">
+            <header class="flex items-center justify-between gap-2">
+              <h2 class="font-title text-title-sm text-light-on-surface-variant" data-design-text-token="title-sm">Karyawan Aktif</h2>
+              <span class="inline-flex items-center justify-center w-8 h-8 rounded bg-success-container text-on-success-container">
+                <i data-lucide="user-check" class="w-4 h-4" aria-hidden="true"></i>
+              </span>
+            </header>
+            <div>
+              <p class="font-headline text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg">1.246</p>
+              <p class="font-body text-body-sm text-light-on-surface-variant mt-1" data-design-text-token="body-sm">97,0% dari total terdaftar</p>
+            </div>
+          </article>
+
+          <!-- KPI 3 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-card-white rounded-md border border-border-subtle p-4 shadow-sm flex flex-col justify-between gap-2 h-full">
+            <header class="flex items-center justify-between gap-2">
+              <h2 class="font-title text-title-sm text-light-on-surface-variant" data-design-text-token="title-sm">Hadir Hari Ini</h2>
+              <span class="inline-flex items-center justify-center w-8 h-8 rounded bg-success-container text-on-success-container">
+                <i data-lucide="check-circle-2" class="w-4 h-4" aria-hidden="true"></i>
+              </span>
+            </header>
+            <div>
+              <p class="font-headline text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg">1.138</p>
+              <p class="font-body text-body-sm text-success mt-1" data-design-text-token="body-sm">Tingkat kehadiran 91,3%</p>
+            </div>
+          </article>
+
+          <!-- KPI 4 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-card-white rounded-md border border-border-subtle p-4 shadow-sm flex flex-col justify-between gap-2 h-full">
+            <header class="flex items-center justify-between gap-2">
+              <h2 class="font-title text-title-sm text-light-on-surface-variant" data-design-text-token="title-sm">Tidak Hadir / Alpa</h2>
+              <span class="inline-flex items-center justify-center w-8 h-8 rounded bg-light-error-container text-light-on-error-container">
+                <i data-lucide="user-x" class="w-4 h-4" aria-hidden="true"></i>
+              </span>
+            </header>
+            <div>
+              <p class="font-headline text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg">18</p>
+              <p class="font-body text-body-sm text-light-error mt-1" data-design-text-token="body-sm">Perlu konfirmasi atasan unit</p>
+            </div>
+          </article>
+
+          <!-- KPI 5 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-card-white rounded-md border border-border-subtle p-4 shadow-sm flex flex-col justify-between gap-2 h-full">
+            <header class="flex items-center justify-between gap-2">
+              <h2 class="font-title text-title-sm text-light-on-surface-variant" data-design-text-token="title-sm">Sedang Cuti</h2>
+              <span class="inline-flex items-center justify-center w-8 h-8 rounded bg-info-container text-on-info-container">
+                <i data-lucide="calendar-off" class="w-4 h-4" aria-hidden="true"></i>
+              </span>
+            </header>
+            <div>
+              <p class="font-headline text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg">42</p>
+              <p class="font-body text-body-sm text-light-on-surface-variant mt-1" data-design-text-token="body-sm">29 Tahunan • 13 Sakit/Khusus</p>
+            </div>
+          </article>
+
+          <!-- KPI 6 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-card-white rounded-md border border-border-subtle p-4 shadow-sm flex flex-col justify-between gap-2 h-full">
+            <header class="flex items-center justify-between gap-2">
+              <h2 class="font-title text-title-sm text-light-on-surface-variant" data-design-text-token="title-sm">Terlambat Hari Ini</h2>
+              <span class="inline-flex items-center justify-center w-8 h-8 rounded bg-warning-container text-on-warning-container">
+                <i data-lucide="clock-alert" class="w-4 h-4" aria-hidden="true"></i>
+              </span>
+            </header>
+            <div>
+              <p class="font-headline text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg">48</p>
+              <p class="font-body text-body-sm text-warning mt-1" data-design-text-token="body-sm">Rata-rata keterlambatan 14 mnt</p>
+            </div>
+          </article>
+
+          <!-- KPI 7 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-card-white rounded-md border border-border-subtle p-4 shadow-sm flex flex-col justify-between gap-2 h-full">
+            <header class="flex items-center justify-between gap-2">
+              <h2 class="font-title text-title-sm text-light-on-surface-variant" data-design-text-token="title-sm">Payroll Bulan Ini</h2>
+              <span class="inline-flex items-center justify-center w-8 h-8 rounded bg-success-container text-on-success-container">
+                <i data-lucide="wallet" class="w-4 h-4" aria-hidden="true"></i>
+              </span>
+            </header>
+            <div>
+              <p class="font-headline text-headline-md text-light-on-surface tabular-nums" data-design-text-token="headline-md">Rp 8.462.500.000</p>
+              <p class="font-body text-body-sm text-light-on-surface-variant mt-1" data-design-text-token="body-sm">Estimasi THP periode Des 2026</p>
+            </div>
+          </article>
+
+          <!-- KPI 8 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-card-white rounded-md border border-border-subtle p-4 shadow-sm flex flex-col justify-between gap-2 h-full">
+            <header class="flex items-center justify-between gap-2">
+              <h2 class="font-title text-title-sm text-light-on-surface-variant" data-design-text-token="title-sm">Menunggu Persetujuan</h2>
+              <span class="inline-flex items-center justify-center w-8 h-8 rounded bg-warning-container text-on-warning-container">
+                <i data-lucide="clipboard-check" class="w-4 h-4" aria-hidden="true"></i>
+              </span>
+            </header>
+            <div>
+              <p class="font-headline text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg">19</p>
+              <p class="font-body text-body-sm text-light-primary mt-1" data-design-text-token="body-sm">8 Cuti • 6 Koreksi • 5 Lembur</p>
+            </div>
+          </article>
+        </section>
+
+        <!-- Charts Row 1: Tren Kehadiran & Analisis Biaya Payroll -->
+        <section class="grid grid-cols-1 lg:grid-cols-3 gap-4 items-stretch">
+          <!-- Attendance Trend Chart (2 cols) -->
+          <article class="lg:col-span-2 bg-card-white rounded-md border border-border-subtle p-5 shadow-sm flex flex-col justify-between gap-4">
+            <header class="flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <h2 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Tren Kehadiran &amp; Pertumbuhan Karyawan</h2>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Persentase kehadiran harian dan total karyawan aktif (Jul – Des 2026)</p>
+              </div>
+              <div class="flex items-center gap-4 text-label-sm">
+                <span class="inline-flex items-center gap-1.5 text-light-on-surface-variant"><span class="w-2.5 h-2.5 rounded-full bg-light-primary"></span> Kehadiran (%)</span>
+                <span class="inline-flex items-center gap-1.5 text-light-on-surface-variant"><span class="w-2.5 h-2.5 rounded-full bg-info"></span> Pertumbuhan SDM</span>
+              </div>
+            </header>
+            <div class="grid grid-cols-6 gap-3 items-end h-44 pt-4 border-b border-border-subtle pb-2">
+              <div class="flex flex-col items-center gap-2 h-full justify-end">
+                <div class="w-full max-w-[40px] flex items-end gap-1 h-32">
+                  <div class="w-1/2 bg-light-primary rounded-t-sm h-[86%]" title="Kehadiran Jul: 89%"></div>
+                  <div class="w-1/2 bg-info/70 rounded-t-sm h-[72%]" title="Karyawan Jul: 1.160"></div>
+                </div>
+                <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Jul</span>
+              </div>
+              <div class="flex flex-col items-center gap-2 h-full justify-end">
+                <div class="w-full max-w-[40px] flex items-end gap-1 h-32">
+                  <div class="w-1/2 bg-light-primary rounded-t-sm h-[88%]" title="Kehadiran Agu: 90%"></div>
+                  <div class="w-1/2 bg-info/70 rounded-t-sm h-[76%]" title="Karyawan Agu: 1.188"></div>
+                </div>
+                <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Agu</span>
+              </div>
+              <div class="flex flex-col items-center gap-2 h-full justify-end">
+                <div class="w-full max-w-[40px] flex items-end gap-1 h-32">
+                  <div class="w-1/2 bg-light-primary rounded-t-sm h-[91%]" title="Kehadiran Sep: 91%"></div>
+                  <div class="w-1/2 bg-info/70 rounded-t-sm h-[80%]" title="Karyawan Sep: 1.210"></div>
+                </div>
+                <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Sep</span>
+              </div>
+              <div class="flex flex-col items-center gap-2 h-full justify-end">
+                <div class="w-full max-w-[40px] flex items-end gap-1 h-32">
+                  <div class="w-1/2 bg-light-primary rounded-t-sm h-[89%]" title="Kehadiran Okt: 89%"></div>
+                  <div class="w-1/2 bg-info/70 rounded-t-sm h-[84%]" title="Karyawan Okt: 1.228"></div>
+                </div>
+                <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Okt</span>
+              </div>
+              <div class="flex flex-col items-center gap-2 h-full justify-end">
+                <div class="w-full max-w-[40px] flex items-end gap-1 h-32">
+                  <div class="w-1/2 bg-light-primary rounded-t-sm h-[92%]" title="Kehadiran Nov: 92%"></div>
+                  <div class="w-1/2 bg-info/70 rounded-t-sm h-[88%]" title="Karyawan Nov: 1.246"></div>
+                </div>
+                <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Nov</span>
+              </div>
+              <div class="flex flex-col items-center gap-2 h-full justify-end">
+                <div class="w-full max-w-[40px] flex items-end gap-1 h-32">
+                  <div class="w-1/2 bg-emerald-brand rounded-t-sm h-[94%]" title="Kehadiran Des: 91,3%"></div>
+                  <div class="w-1/2 bg-info rounded-t-sm h-[95%]" title="Karyawan Des: 1.284"></div>
+                </div>
+                <span class="font-label text-label-sm text-light-on-surface font-semibold" data-design-text-token="label-sm">Des</span>
+              </div>
+            </div>
+            <div class="flex flex-wrap items-center justify-between gap-2 text-body-sm text-light-on-surface-variant">
+              <span>Rata-rata kehadiran 6 bulan: <strong class="text-light-on-surface tabular-nums">90,6%</strong></span>
+              <span>Pertumbuhan SDM YoY: <strong class="text-success tabular-nums">+10,7%</strong></span>
+            </div>
+          </article>
+
+          <!-- Distribusi Status Kerja & Departemen -->
+          <article class="bg-card-white rounded-md border border-border-subtle p-5 shadow-sm flex flex-col justify-between gap-4">
+            <header>
+              <h2 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Distribusi Status &amp; Departemen</h2>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Komposisi 1.284 karyawan aktif &amp; kontrak</p>
+            </header>
+            <div class="flex flex-col gap-3">
+              <div>
+                <div class="flex justify-between text-body-sm mb-1">
+                  <span class="text-light-on-surface">Karyawan Tetap (PKWTT)</span>
+                  <span class="font-medium text-light-on-surface tabular-nums">684 (53,3%)</span>
+                </div>
+                <div class="w-full h-2 rounded-full bg-subtle-gray overflow-hidden">
+                  <div class="h-full bg-light-primary rounded-full w-[53%]"></div>
+                </div>
+              </div>
+              <div>
+                <div class="flex justify-between text-body-sm mb-1">
+                  <span class="text-light-on-surface">Kontrak (PKWT)</span>
+                  <span class="font-medium text-light-on-surface tabular-nums">342 (26,6%)</span>
+                </div>
+                <div class="w-full h-2 rounded-full bg-subtle-gray overflow-hidden">
+                  <div class="h-full bg-info rounded-full w-[27%]"></div>
+                </div>
+              </div>
+              <div>
+                <div class="flex justify-between text-body-sm mb-1">
+                  <span class="text-light-on-surface">Tenaga Harian &amp; Proyek</span>
+                  <span class="font-medium text-light-on-surface tabular-nums">164 (12,8%)</span>
+                </div>
+                <div class="w-full h-2 rounded-full bg-subtle-gray overflow-hidden">
+                  <div class="h-full bg-warning rounded-full w-[13%]"></div>
+                </div>
+              </div>
+              <div>
+                <div class="flex justify-between text-body-sm mb-1">
+                  <span class="text-light-on-surface">Pendidik / Medis / Magang</span>
+                  <span class="font-medium text-light-on-surface tabular-nums">94 (7,3%)</span>
+                </div>
+                <div class="w-full h-2 rounded-full bg-subtle-gray overflow-hidden">
+                  <div class="h-full bg-light-secondary rounded-full w-[7%]"></div>
+                </div>
+              </div>
+            </div>
+            <div class="pt-3 border-t border-border-subtle flex items-center justify-between text-body-sm text-light-on-surface-variant">
+              <span>Unit terbesar: <strong class="text-light-on-surface">Operasional &amp; Gudang</strong></span>
+              <span class="tabular-nums font-medium text-light-primary">412 org</span>
+            </div>
+          </article>
+        </section>
+
+        <!-- Bottom Grid: Pusat Persetujuan, Kontrak Berakhir, Aktivitas Terbaru -->
+        <section class="grid grid-cols-1 lg:grid-cols-3 gap-4 items-stretch">
+          <!-- Pending Approval Tasks -->
+          <article class="bg-card-white rounded-md border border-border-subtle p-5 shadow-sm flex flex-col gap-4">
+            <header class="flex items-center justify-between">
+              <h2 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Tugas Persetujuan</h2>
+              <span data-component-id="badge-warning" data-component-type="badge" data-component-variant="warning" class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-warning-container text-on-warning-container font-label text-label-sm">
+                <span data-design-text-token="label-sm">19 Menunggu</span>
+              </span>
+            </header>
+            <div class="flex flex-col divide-y divide-border-subtle">
+              <div class="py-3 first:pt-0 flex items-start justify-between gap-3">
+                <div>
+                  <p class="font-title text-title-sm text-light-on-surface" data-design-text-token="title-sm">Cuti Tahunan • Rizky Pratama</p>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">09/12/2026 – 11/12/2026 (3 hari)</p>
+                </div>
+                <div class="flex items-center gap-1.5 shrink-0">
+                  <button type="button" onclick="approveItem(this)" class="px-2.5 py-1 rounded bg-light-primary text-light-on-primary text-label-sm hover:bg-light-primary-container">Setujui</button>
+                </div>
+              </div>
+              <div class="py-3 flex items-start justify-between gap-3">
+                <div>
+                  <p class="font-title text-title-sm text-light-on-surface" data-design-text-token="title-sm">Koreksi Absen • Siti Rahmawati</p>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">03/12/2026 • Lupa check-out GPS</p>
+                </div>
+                <div class="flex items-center gap-1.5 shrink-0">
+                  <button type="button" onclick="approveItem(this)" class="px-2.5 py-1 rounded bg-light-primary text-light-on-primary text-label-sm hover:bg-light-primary-container">Setujui</button>
+                </div>
+              </div>
+              <div class="py-3 last:pb-0 flex items-start justify-between gap-3">
+                <div>
+                  <p class="font-title text-title-sm text-light-on-surface" data-design-text-token="title-sm">Lembur Proyek • Ahmad Fauzi</p>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">02/12/2026 • 3,5 jam (Shift Malam)</p>
+                </div>
+                <div class="flex items-center gap-1.5 shrink-0">
+                  <button type="button" onclick="approveItem(this)" class="px-2.5 py-1 rounded bg-light-primary text-light-on-primary text-label-sm hover:bg-light-primary-container">Setujui</button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Upcoming Contract Expirations -->
+          <article class="bg-card-white rounded-md border border-border-subtle p-5 shadow-sm flex flex-col gap-4">
+            <header class="flex items-center justify-between">
+              <h2 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Kontrak Akan Berakhir</h2>
+              <span class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">30 Hari ke Depan</span>
+            </header>
+            <div class="flex flex-col divide-y divide-border-subtle">
+              <div class="py-3 first:pt-0 flex items-center justify-between gap-3">
+                <div>
+                  <p class="font-title text-title-sm text-light-on-surface" data-design-text-token="title-sm">Hendra Wijaya</p>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">PKWT • Logistik Makassar</p>
+                </div>
+                <span class="px-2.5 py-0.5 rounded-full bg-light-error-container text-light-on-error-container font-label text-label-sm tabular-nums">12/12/2026</span>
+              </div>
+              <div class="py-3 flex items-center justify-between gap-3">
+                <div>
+                  <p class="font-title text-title-sm text-light-on-surface" data-design-text-token="title-sm">Putri Handayani</p>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">PKWT • Kasir Cabang Surabaya</p>
+                </div>
+                <span class="px-2.5 py-0.5 rounded-full bg-warning-container text-on-warning-container font-label text-label-sm tabular-nums">19/12/2026</span>
+              </div>
+              <div class="py-3 last:pb-0 flex items-center justify-between gap-3">
+                <div>
+                  <p class="font-title text-title-sm text-light-on-surface" data-design-text-token="title-sm">dr. Bagus Santoso</p>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Kontrak Medis • RS Harapan Kasih</p>
+                </div>
+                <span class="px-2.5 py-0.5 rounded-full bg-warning-container text-on-warning-container font-label text-label-sm tabular-nums">28/12/2026</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Recent Activities -->
+          <article class="bg-card-white rounded-md border border-border-subtle p-5 shadow-sm flex flex-col gap-4">
+            <header class="flex items-center justify-between">
+              <h2 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Aktivitas Terbaru</h2>
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Hari Ini</span>
+            </header>
+            <div class="flex flex-col divide-y divide-border-subtle">
+              <div class="py-3 first:pt-0 flex items-center gap-3">
+                <span class="w-2 h-2 rounded-full bg-success shrink-0"></span>
+                <div>
+                  <p class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Simulasi Payroll Des 2026 selesai dihitung untuk 1.246 karyawan.</p>
+                  <p class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">14:20 WITA • Dewi Lestari (Payroll)</p>
+                </div>
+              </div>
+              <div class="py-3 flex items-center gap-3">
+                <span class="w-2 h-2 rounded-full bg-info shrink-0"></span>
+                <div>
+                  <p class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">3 karyawan baru ditambahkan ke unit Cabang Makassar.</p>
+                  <p class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">11:05 WITA • Nadia Kusuma</p>
+                </div>
+              </div>
+              <div class="py-3 last:pb-0 flex items-center gap-3">
+                <span class="w-2 h-2 rounded-full bg-warning shrink-0"></span>
+                <div>
+                  <p class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Kebijakan Geofencing diperbarui untuk Gudang Balikpapan.</p>
+                  <p class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">09:12 WITA • Admin Sistem</p>
+                </div>
+              </div>
+            </div>
+          </article>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+  <script>
+    function toggleMobileSidebar() {
+      const sidebar = document.getElementById('app-sidebar');
+      const backdrop = document.getElementById('sidebar-backdrop');
+      sidebar.classList.toggle('-translate-x-full');
+      backdrop.classList.toggle('hidden');
+    }
+    function toggleOrgDropdown() {
+      document.getElementById('org-dropdown').classList.toggle('hidden');
+    }
+    function selectOrg(name) {
+      document.getElementById('active-org-name').textContent = name;
+      document.getElementById('org-dropdown').classList.add('hidden');
+    }
+    function approveItem(btn) {
+      btn.textContent = 'Disetujui';
+      btn.disabled = true;
+      btn.classList.remove('bg-light-primary', 'text-light-on-primary', 'hover:bg-light-primary-container');
+      btn.classList.add('bg-success-container', 'text-on-success-container');
+    }
+  </script>
+
+
+</body></html>
